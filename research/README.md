@@ -27,6 +27,7 @@
 | `backtest_full.py` | 完整回测：置换检验 / 成本敏感性 / 跨品种迁移 / walk-forward |
 | `engine.py` | 回测引擎（逐笔记录、双边成本、权益曲线、MAE）|
 | `intraday.py` | 小时线检验 |
+| `staged.py` | 分批建仓 / 分批出场 / 入场阈值敏感性 |
 
 ## 跨期与因子
 
@@ -52,6 +53,7 @@ python3 exch_fetch.py SHFE CZCE   # 约 60 分钟，可断点续传
 python3 perexpiry.py        # 协整
 python3 backtest_full.py    # 置换检验，约 10 分钟
 python3 significance.py
+python3 staged.py           # 分批方案对比
 python3 calspread.py
 python3 carry_events.py     # 约 10 分钟
 python3 factors.py
