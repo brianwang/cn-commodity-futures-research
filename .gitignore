@@ -1,0 +1,19 @@
+# 数据与缓存（体积大，用脚本重新生成）
+research/data/
+*.pkl
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 凭据（绝不入库）
+.tq_auth
+.tushare_token
+.env
+
+# 输出图表（可选：想展示就删掉这行）
+# research/*.png
