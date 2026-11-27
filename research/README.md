@@ -38,6 +38,7 @@
 | `factors.py` | 六因子截面检验（动量 / 反转 / 低波 / carry）|
 | `tsmom.py` | 时序动量 |
 | `tsmom_diag.py` | 多空拆解 / 分年度 / 成本敏感性 / 参数置换 |
+| `portfolio.py` | 双对并行组合（EB−L + EB−PP）：相关性、置换检验、窗口敏感性 |
 
 ## 绘图
 
@@ -58,6 +59,7 @@ python3 calspread.py
 python3 carry_events.py     # 约 10 分钟
 python3 factors.py
 python3 tsmom_diag.py
+python3 portfolio.py       # 双对并行组合
 ```
 
 ## 依赖外部凭据的脚本
